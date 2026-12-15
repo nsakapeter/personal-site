@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peter Nsaka</title>
+<meta name="claude:search" content="A minimal one-page personal website. A short bio in a few lines covering engineering, venture investing, past companies and education, with links to social profiles. A round photo above plain serif type on white with purple links, like a personal homepage or landing page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#10191e);--ink:light-dark(#121212,#e8ecee);--soft:light-dark(#5b6670,#9aa7b0);--accent:light-dark(#6d28d9,#a78bfa);--line:light-dark(#e3ecf0,#22313a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+main{max-width:600px;margin:0 auto;padding:clamp(56px,14vh,140px) 24px 64px}
+.me{width:112px;height:112px;border-radius:50%;object-fit:cover;display:block;margin:0 0 32px 4px;box-shadow:0 0 0 4px var(--bg),0 0 0 7px var(--accent)}
+h1{font-size:clamp(36px,7vw,48px);line-height:1.05;font-weight:600;margin:0 0 28px}
+p{margin:0 0 18px}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a:hover{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.past{color:var(--soft)}
+nav{margin-top:36px;padding-top:20px;border-top:1px solid var(--line);color:var(--soft);font-size:16px}
+nav a{color:var(--ink)}
+</style>
+</head>
+<body>
+<main>
+  <img class="me" src="me.jpg" alt="Peter Nsaka" width="112" height="112">
+  <h1>Peter Nsaka</h1>
+  <p>I'm a staff engineer and tech lead manager at <a href="https://ramp.com">Ramp</a>, where I lead the Developer API: the platform developers and agents use to move money through Ramp.</p>
+  <p>I invest too. I'm building BuiltByX Capital, I'm a Venture Partner at <a href="https://pioneerfund.vc">Pioneer Fund</a>, and I've backed YC companies like <a href="https://overlap.ai">Overlap</a> since 2024.</p>
+  <p class="past">Before Ramp, I was a founder: I started Handled, backed by Y Combinator (S24). I also worked at Shopify and studied AI at Stanford.</p>
+  <nav><a href="https://x.com/peter_nsaka">X</a> &middot; <a href="https://www.linkedin.com/">LinkedIn</a></nav>
+</main>
+</body>
+</html>
